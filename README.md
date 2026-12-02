@@ -106,6 +106,7 @@
 - [Midjourney](https://www.midjourney.com/home) - A text-to-image AI where your imagination is the only limit.
 - [Raphael AI](https://raphael.app) - AI design studio for product photos, ad creatives, and brand visuals.
 - [Stunna](https://stunna-app.com/) - AI photo editor for iPhone and Android with camera-inspired looks and lighting edits; free download with optional paid Pro.
+- [Unblur Image](https://unblurimage.io) - Fixes motion blur and missed focus in photos online with original colors preserved; 1K output is free without sign-up, with paid credits for 2K/4K HD and Fidelity mode.
 - [voxelyo](https://voxelyo.com) - AI photo enhancer for Airbnb, Vrbo, and real estate listing photos, with sky replacement and twilight conversion on a flat-rate unlimited subscription.
 
 ## 📷 Image Processing and Computer Vision
