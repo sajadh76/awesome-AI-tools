@@ -243,7 +243,7 @@ To suggest a tool or report a broken link, please [open an issue](https://github
   <a href="https://github.com/shibley" title="shibley"><img src="https://avatars.githubusercontent.com/u/402991?v=4&s=128" width="64" height="64" alt="shibley"></a>
   <a href="https://github.com/maamalama" title="maamalama"><img src="https://avatars.githubusercontent.com/u/38397684?v=4&s=128" width="64" height="64" alt="maamalama"></a>
   <a href="https://github.com/Theaxiom" title="Theaxiom"><img src="https://avatars.githubusercontent.com/u/57013?v=4&s=128" width="64" height="64" alt="Theaxiom"></a>
-  <a href="https://github.com/wizgenerator" title="wizgenerator"><img src="https://avatars.githubusercontent.com/u/275525292?v=4&s=128" width="64" height="64" alt="wizgenerator"></a>
+  <a href="https://github.com/careerpine" title="careerpine"><img src="https://avatars.githubusercontent.com/u/275525292?v=4&s=128" width="64" height="64" alt="careerpine"></a>
   <a href="https://github.com/andsnw" title="andsnw"><img src="https://avatars.githubusercontent.com/u/20721160?v=4&s=128" width="64" height="64" alt="andsnw"></a>
 </p>
 <!-- contributors:end -->
