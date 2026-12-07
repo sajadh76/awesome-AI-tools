@@ -60,6 +60,7 @@
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base desktop app for retrieving context from files, webpages, recordings, emails, and notes.
 
 ## 💼 Career
+- [Aethel](https://aethel.pro/practice) - Interview practice for developer roles and levels with an instant check on each answer and optional AI feedback; free, no account.
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
 
 ## 🤖 ChatBot, Summarization, and Note-Taking
