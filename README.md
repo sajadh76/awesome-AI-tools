@@ -119,6 +119,7 @@
 
 ## 🧰 Other Tools
 - [AISO Tools](https://aisotools.com) - Checks whether ChatGPT, Perplexity and other AI assistants actually recommend a given product, and reports the gaps that keep it from being cited.
+- [AITrustList](https://aitrustlist.com) - Free public directory that ranks AI tools by verified monthly web traffic and month-over-month growth instead of upvotes. Each entry carries named-editor pros and cons with a last-verified date, and lifetime software deals are tracked.
 - [BlynkAI Telo](https://blynkai.app/telo/) - An AI wellness companion for iPhone that uses Apple Health context and user-logged events to help people reflect on readiness, recovery, sleep, and daily body-state trends.
 - [Flux](https://www.flux.ai/p) - An AI-powered EDA tool featuring a Copilot that reviews designs, interprets datasheets, and can even route your board.
 - [LLM Pulse](https://llmpulse.ai/) - Monitors brand mentions, citations, sentiment, and competitor share of voice across AI search engines.
