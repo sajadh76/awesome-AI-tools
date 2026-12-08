@@ -42,6 +42,7 @@
 - [Alpha OSINT Prospector](https://github.com/johnisanerd/alphaosint-prospector) - 🔓 Claude Code plugin for B2B prospecting that finds companies hiring for the roles you sell into, scores them 0-100 and names decision-makers. Paid Apify usage.
 - [API.market MCP Gateway](https://api.market/api/mcp/gateway) - Hosted API discovery and execution for AI agents; account required, OAuth/API key, per-API pricing.
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 🔓 A powerful platform that allows you to create, deploy, and manage continuous AI agents that automate complex workflows.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - 🔓 MIT-licensed MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`), OpenAPI 3.0.3, and Agent Skill for virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - 🔓 Records the traffic between an AI agent and its model provider, then replays it without calling the provider to reproduce a run.
 - [SandBase](https://sandbase.ai/) - Open-source CLI and local MCP bridge for discovering and running 2,000+ AI models through one API.
 - [Tale](https://tale.dev/) - Open-source project workspace where teams delegate tasks to AI agents in persistent sandboxes and review their reports and deliverables together.
