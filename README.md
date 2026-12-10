@@ -61,6 +61,7 @@
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
+- [Unive AI](https://unive.ai/?utm_source=github&utm_medium=listing&utm_campaign=awesome-AI-tools) - AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
 
 ## 🤖 ChatBot, Summarization, and Note-Taking
 - [DeepSeek](https://www.deepseek.com/) - Rivals leading systems like OpenAI's ChatGPT, achieving comparable performance with significantly lower costs and resource consumption.
