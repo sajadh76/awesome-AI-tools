@@ -58,6 +58,7 @@
 - [OpenClaw](https://openclaw.ai/) - Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - 🔓 Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base desktop app for retrieving context from files, webpages, recordings, emails, and notes.
+- [Sprites](https://www.sprites.ai) - AI marketing agent that runs Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads plus SEO, with every change proposed as an approval card first. Paid, from $29/month.
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
