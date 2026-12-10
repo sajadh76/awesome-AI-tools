@@ -115,6 +115,7 @@
 ## 🧮 Mathematics and Calculations
 - [Cymath](https://www.cymath.com) - Solves math problems step-by-step.
 - [Symbolab](https://www.symbolab.com) - Advanced tool for algebra, calculus, and other math subjects.
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - 🔓 Render structured model-generated drawing instructions as step-by-step whiteboard explanations, with recorded math lessons; new generation requires API keys.
 - [Wolfram Alpha](https://www.wolframalpha.com) - Computational engine that solves math problems, provides data analysis, and more.
 
 ## 🧰 Other Tools
