@@ -52,6 +52,7 @@
 - [Autoposting](https://autoposting.ai/) - AI social media manager: generates posts in your own voice, clips long video, builds carousels, and schedules to X, LinkedIn, Instagram, Threads and YouTube.
 - [BlynkAI Tudo](https://blynkai.app/tudo/) - An AI task manager for iPhone that turns voice notes, screenshots, shared content, and complex goals into organized tasks and subtasks.
 - [BulkPublish](https://app.bulkpublish.com/docs) - AI-agent social media publishing platform for creating, adapting, batch scheduling, cross-channel publishing, and analytics through API and MCP access.
+- [Lead Scorer](https://lead-scorer.com/docs/mcp) - Connects AI agents to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and sales opportunity tracking. Free CRM plan available.
 - [LogNorm](https://lognorm.com) - SEO and GEO growth backlog worked by AI agents (Claude Code, Codex, Cursor) via MCP; fixes verified on the live site.
 - [N8N](https://n8n.io/) - Secure and AI-native workflow automation tool for technical people.
 - [NotFair](https://github.com/nowork-studio/NotFair) - 🔓 Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads, powered by the Google Ads, Meta Ads, Search Console, and GA4 MCPs.
