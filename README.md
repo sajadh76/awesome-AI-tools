@@ -235,14 +235,14 @@ To suggest a tool or report a broken link, please [open an issue](https://github
   <a href="https://github.com/keisuke3602" title="keisuke3602"><img src="https://avatars.githubusercontent.com/u/50649985?v=4&s=128" width="64" height="64" alt="keisuke3602"></a>
   <a href="https://github.com/dskuldeep" title="dskuldeep"><img src="https://avatars.githubusercontent.com/u/157639875?v=4&s=128" width="64" height="64" alt="dskuldeep"></a>
   <a href="https://github.com/xqliu" title="xqliu"><img src="https://avatars.githubusercontent.com/u/22554?v=4&s=128" width="64" height="64" alt="xqliu"></a>
-  <a href="https://github.com/theluckystrike" title="theluckystrike"><img src="https://avatars.githubusercontent.com/u/51033404?v=4&s=128" width="64" height="64" alt="theluckystrike"></a>
   <a href="https://github.com/nien-cheng" title="nien-cheng"><img src="https://avatars.githubusercontent.com/u/131891871?v=4&s=128" width="64" height="64" alt="nien-cheng"></a>
   <a href="https://github.com/pranshuchittora" title="pranshuchittora"><img src="https://avatars.githubusercontent.com/u/32242596?v=4&s=128" width="64" height="64" alt="pranshuchittora"></a>
   <a href="https://github.com/runshouse" title="runshouse"><img src="https://avatars.githubusercontent.com/u/23641679?v=4&s=128" width="64" height="64" alt="runshouse"></a>
-  <br>
   <a href="https://github.com/shibley" title="shibley"><img src="https://avatars.githubusercontent.com/u/402991?v=4&s=128" width="64" height="64" alt="shibley"></a>
+  <br>
   <a href="https://github.com/maamalama" title="maamalama"><img src="https://avatars.githubusercontent.com/u/38397684?v=4&s=128" width="64" height="64" alt="maamalama"></a>
   <a href="https://github.com/Theaxiom" title="Theaxiom"><img src="https://avatars.githubusercontent.com/u/57013?v=4&s=128" width="64" height="64" alt="Theaxiom"></a>
+  <a href="https://github.com/veronicalynn0528" title="veronicalynn0528"><img src="https://avatars.githubusercontent.com/u/252457050?v=4&s=128" width="64" height="64" alt="veronicalynn0528"></a>
   <a href="https://github.com/careerpine" title="careerpine"><img src="https://avatars.githubusercontent.com/u/275525292?v=4&s=128" width="64" height="64" alt="careerpine"></a>
   <a href="https://github.com/andsnw" title="andsnw"><img src="https://avatars.githubusercontent.com/u/20721160?v=4&s=128" width="64" height="64" alt="andsnw"></a>
 </p>
