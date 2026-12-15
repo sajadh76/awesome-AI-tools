@@ -82,6 +82,7 @@
 - [ZAMA](https://www.zama.ai/) - Build confidential applications on any blockchain.
 
 ## 💰 Finance
+- [AutoCat](https://autocatsol.com) - AI toolkit for Solana token analysis, covering rug-check flags, holder distribution, liquidity depth and slippage through a browser suite, a Telegram bot and an MCP server; free to use with no sign-up.
 - [Chaingpt](https://www.chaingpt.org/) - Advanced AI model that assists individuals and businesses working on Blockchain and cryptocurrency projects.
 - [Equibles](https://equibles.com) - Adds US stock data to ChatGPT, Claude and other AI assistants over MCP, covering SEC filings, financial statements, earnings call transcripts, insider trades and 13F holdings with links to the source documents; free plan available.
 - [PB-TABL](https://github.com/rezapaki1376/PB-TABL) - 🔓 This repository contains code for predicting market direction using data from the limit order book.
