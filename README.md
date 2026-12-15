@@ -131,6 +131,7 @@
 - [Canva](https://www.canva.com) - Graphic design platform with templates for presentations and social media.
 - [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) - Desktop interface design app whose built-in MCP server lets Claude Code, Codex or Gemini CLI read and edit .fig designs. Free.
 - [Gamma](https://gamma.app) - AI-powered tool to create presentations quickly.
+- [Hang a Masterpiece](https://hangamasterpiece.com/your-room) - Maps the free wall space in a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts drawn to scale, previewed on your own wall. The AI assistant is free; framed prints are paid.
 - [Kamply](https://kamplyapp.com) - Builds social posts, carousels, video reels, ads and decks in your branding, using a marketing crew inside a Mac desktop app. Paid, and it runs on your own Claude Code or Codex plan.
 
 ## 💻 Programming
