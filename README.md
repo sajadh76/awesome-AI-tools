@@ -68,6 +68,7 @@
 - [Gemini](https://gemini.google.com/) - Google's multimodal AI assistant for chat, writing, research, coding, and image understanding.
 - [Glasp](https://glasp.co/) - Highlights web pages and PDFs, shows YouTube transcripts with AI summaries, and exports notes to Markdown, Notion, and Obsidian. Free plan available.
 - [Grok](https://grok.com/) - Free AI assistant from xAI with real-time search, image generation, and trend analysis.
+- [Knovum](https://github.com/madebyzan/knovum) - 🔓 Keeps notes, PDFs, scans and recordings on one canvas with on-device transcription, speaker labels and OCR, and returns search hits that point back to the page, paragraph or audio second they came from. Free and MIT-licensed for macOS and Windows, with answers powered by a model you configure yourself.
 - [NotebookLM](https://notebooklm.google/) - A tool by Google that helps users understand and organize their documents through summarization, question-answering, and audio overviews.
 - [NoteGPT](https://www.notegpt.com) - Summarizes PDFs, articles, and more using AI.
 - [ORANO](https://oranoai.com) - Turns saved Reels, TikToks, YouTube videos and articles into searchable summaries and step-by-step plans; free to download, optional Pro plan.
