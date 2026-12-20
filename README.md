@@ -61,6 +61,7 @@
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
+- [Jobicy](https://jobicy.com/jobs-rss-feed) - Remote job search for AI assistants and agents via MCP server and free no-key API, with salary ranges.
 
 ## 🤖 ChatBot, Summarization, and Note-Taking
 - [DeepSeek](https://www.deepseek.com/) - Rivals leading systems like OpenAI's ChatGPT, achieving comparable performance with significantly lower costs and resource consumption.
