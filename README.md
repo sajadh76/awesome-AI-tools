@@ -46,6 +46,7 @@
 - [SandBase](https://sandbase.ai/) - Open-source CLI and local MCP bridge for discovering and running 2,000+ AI models through one API.
 - [Tale](https://tale.dev/) - Open-source project workspace where teams delegate tasks to AI agents in persistent sandboxes and review their reports and deliverables together.
 - [Taskade](https://taskade.com) - AI-native workspace platform to build apps, deploy autonomous AI agents, and automate workflows with 100+ integrations - from one prompt.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams that finds ICP-matched B2B leads and prepares LinkedIn and email outbound, with a hosted MCP server and skills for Claude Code, Cursor and Codex.
 - [Zaru](https://myzaru.com) - Personal AI assistant for email, calendar and web research that shows each step as it works, waits for your approval before it sends a message or changes your calendar.
 
 ## 🔄 Automation
