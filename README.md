@@ -85,6 +85,7 @@
 - [Chaingpt](https://www.chaingpt.org/) - Advanced AI model that assists individuals and businesses working on Blockchain and cryptocurrency projects.
 - [Equibles](https://equibles.com) - Adds US stock data to ChatGPT, Claude and other AI assistants over MCP, covering SEC filings, financial statements, earnings call transcripts, insider trades and 13F holdings with links to the source documents; free plan available.
 - [PB-TABL](https://github.com/rezapaki1376/PB-TABL) - 🔓 This repository contains code for predicting market direction using data from the limit order book.
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 🔓 Analyze company filings and market news with AI agents, then test a Python trading strategy on historical data.
 
 ## 📚 Free eBook Download
 - [Open Library](https://openlibrary.org) - Collection of free eBooks for borrowing and reading.
