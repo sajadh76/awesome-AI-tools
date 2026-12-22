@@ -58,6 +58,7 @@
 - [OpenClaw](https://openclaw.ai/) - Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - 🔓 Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base desktop app for retrieving context from files, webpages, recordings, emails, and notes.
+- [Seonix](https://seonix.ai/) - Audits a website for SEO issues, researches keywords, then writes articles and publishes them on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
