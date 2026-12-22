@@ -174,6 +174,7 @@
 ## 🎤 Voice Generation
 - [CharaVox](https://charavox.com) - AI voice generation platform with character voices, voice cloning, and studio-quality TTS in 6 languages (en/zh/ja/ko/es/pt). Powered by VoxCPM.
 - [ElevenLabs](https://elevenlabs.io/) - Create lifelike speech with our AI voice generator and voice agents platform. Access 5000+ voices in 70+ languages with secure APIs and SDKs.
+- [FireVoice](https://github.com/fabwaseem/firevoice) - 🔓 Desktop app for text to speech, voice cloning, dictation and dubbing that runs on your own computer.
 
 ## 📝 Writing
 - [BeLikeNative](https://belikenative.com) - Chrome side panel that checks English for people who write it as a second language, giving a one-line reason for each fix, and rewrites tone or translates with Chrome's built-in AI.
