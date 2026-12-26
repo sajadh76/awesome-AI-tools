@@ -167,6 +167,7 @@
 - [Magic Hour](https://magichour.ai/) - AI creative platform for text-to-video, image-to-video, video-to-video, face swap, lip sync, image generation, and audio tools, with a public API.
 - [OpusClip](https://www.opus.pro/) - Turns long videos into shorts and publishes them to all social platforms in one click.
 - [SEELE TV](https://seele.tv/) - Cinematic AI video studio with scene consistency and shot-level camera control.
+- [Shotline](https://naicongh.gumroad.com/l/shotline) - Local-first AI video shot planner with continuity locks, runtime checks, and JSON/CSV/Markdown prompt export. Paid.
 - [shortshort](https://www.shortshort.io/) - Turns one long talk, podcast or webinar into vertical 9:16 shorts, with a speaker-tracking crop and word-level captions.
 - [ShortSmash](https://github.com/hydope/shortsmash) - 🔓 Generates vertical shorts from a single prompt: AI script, neural voiceover, verified stock footage, karaoke captions, and one-click publishing to social platforms.
 - [Wedding AI](https://weddingai.studio) - AI wedding invitation video maker that turns templates, names, and photos into an HD MP4.
