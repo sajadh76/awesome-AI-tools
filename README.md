@@ -178,6 +178,7 @@
 ## 📝 Writing
 - [BeLikeNative](https://belikenative.com) - Chrome side panel that checks English for people who write it as a second language, giving a one-line reason for each fix, and rewrites tone or translates with Chrome's built-in AI.
 - [Copy.ai](https://copy.ai) - Assists in writing marketing copy, social media posts, etc.
+- [HearYou Voice](https://gethearyou.com) - Offline dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app. Free 14-day trial, then paid once.
 - [ImagineYourBook](https://www.imagineyourbook.com/) - Plans and drafts full manuscripts chapter by chapter, with series story bibles and Word/EPUB/Markdown export.
 - [Jasper.ai](https://jasper.ai) - AI for content creation, especially useful for SEO-optimized writing.
 - [kdpbook.io](https://kdpbook.io) - AI book studio for Amazon KDP: describe a book in a chat and get the print PDF, full-wrap cover, Kindle eBook and listing, ready to upload.
