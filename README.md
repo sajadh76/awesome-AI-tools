@@ -38,6 +38,7 @@
 - [👥 Contributors](#-contributors)
 
 ## 🧠 Agentic AI
+- [Agnost AI](https://agnost.ai) - Hosted evals for AI agents in production that judge every conversation against plain-English checks, turn failures into eval datasets and run them as a CI check on pull requests; free plan available.
 - [Aident Loadout](https://aident.ai) - Remote MCP server and CLI that gives AI agents 400+ Skills and reusable app connections through one account; free pay-as-you-go plan available.
 - [Alpha OSINT Prospector](https://github.com/johnisanerd/alphaosint-prospector) - 🔓 Claude Code plugin for B2B prospecting that finds companies hiring for the roles you sell into, scores them 0-100 and names decision-makers. Paid Apify usage.
 - [API.market MCP Gateway](https://api.market/api/mcp/gateway) - Hosted API discovery and execution for AI agents; account required, OAuth/API key, per-API pricing.
