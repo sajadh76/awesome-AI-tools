@@ -72,6 +72,7 @@
 - [NoteGPT](https://www.notegpt.com) - Summarizes PDFs, articles, and more using AI.
 - [ORANO](https://oranoai.com) - Turns saved Reels, TikToks, YouTube videos and articles into searchable summaries and step-by-step plans; free to download, optional Pro plan.
 - [Screenpipe](https://screenpipe.com) - Searches locally captured screen text and audio for meeting notes and work summaries.
+- [Seb AI](https://sebaioffical.lovable.app) - Free cloud AI assistant by Seb AI Inc with no sign-up, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models with tools and reasoning; S4/S4.1 are premium and trained by Seb AI Inc.
 - [SummarizAI](https://summarizai.ink) - Chrome extension for on-page YouTube summary, chapters, chat, and Study flashcards (free plan for students).
 - [TLDR This](https://tldrthis.com) - Simplifies and summarizes lengthy articles or papers.
 - [WSUP AI](https://wsupai.app/) - Free AI character chat in the browser — talk to AI characters with no sign up. SFW only.
