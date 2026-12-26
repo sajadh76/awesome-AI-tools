@@ -74,6 +74,7 @@
 - [Screenpipe](https://screenpipe.com) - Searches locally captured screen text and audio for meeting notes and work summaries.
 - [SummarizAI](https://summarizai.ink) - Chrome extension for on-page YouTube summary, chapters, chat, and Study flashcards (free plan for students).
 - [TLDR This](https://tldrthis.com) - Simplifies and summarizes lengthy articles or papers.
+- [Velorimi](https://velorimi.com/) - Browser-based AI character roleplay and interactive storytelling platform with persistent memory, dynamic expressions, and SillyTavern card import.
 - [WSUP AI](https://wsupai.app/) - Free AI character chat in the browser — talk to AI characters with no sign up. SFW only.
 
 ## 🔐 Cybersecurity and Hacking
