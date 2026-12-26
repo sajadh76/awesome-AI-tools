@@ -61,6 +61,7 @@
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
+- [OfferWoo](https://offerwoo.com/en/) - Real-time AI interview assistant grounded in your resume and job description, with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback.
 
 ## 🤖 ChatBot, Summarization, and Note-Taking
 - [DeepSeek](https://www.deepseek.com/) - Rivals leading systems like OpenAI's ChatGPT, achieving comparable performance with significantly lower costs and resource consumption.
