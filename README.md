@@ -38,6 +38,7 @@
 - [👥 Contributors](#-contributors)
 
 ## 🧠 Agentic AI
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - 🔓 MCP server and collaborative room workspace connecting Claude Code, Codex, Gemini CLI, and Cursor agents; free tier available.
 - [Aident Loadout](https://aident.ai) - Remote MCP server and CLI that gives AI agents 400+ Skills and reusable app connections through one account; free pay-as-you-go plan available.
 - [Alpha OSINT Prospector](https://github.com/johnisanerd/alphaosint-prospector) - 🔓 Claude Code plugin for B2B prospecting that finds companies hiring for the roles you sell into, scores them 0-100 and names decision-makers. Paid Apify usage.
 - [API.market MCP Gateway](https://api.market/api/mcp/gateway) - Hosted API discovery and execution for AI agents; account required, OAuth/API key, per-API pricing.
