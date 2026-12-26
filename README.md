@@ -99,6 +99,7 @@
 
 ## 🌄 Image Generation and Enhancement
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one uploaded photo into practical guidance for color analysis, outfits, hairstyles, and glasses.
+- [Banana Pro AI](https://bananaproai.app/remove-scribbles-from-photo) - Browser-based AI photo cleanup and restoration suite for erasing scribbles, humanizing AI portraits, colorizing vintage prints, and uncropping.
 - [ClearCrowds](https://www.clearcrowds.com) - AI photo cleanup editor for removing crowds, clutter, glasses glare, text, numbers, and unwanted objects from photos.
 - [EmptyRoom AI](https://emptyroomai.com) - Virtual staging that furnishes vacant real estate listing photos in any style.
 - [ImageChanger](https://aiimagechanger.app/) - Browser-based AI photo editor with 38 focused workflows for backgrounds, portraits, objects, restoration, and creative transformations.
