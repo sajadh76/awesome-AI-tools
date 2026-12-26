@@ -1,124 +1,184 @@
 name: VirusTotal
 
-# Checks every link a pull request adds against VirusTotal.
+# Once an hour, checks the links added by open pull requests that are new or have
+# changed since their last check, and posts the results as one comment per PR.
 #
-# Security: this uses pull_request_target so the VT_API_KEY secret is available
-# for pull requests from forks. It never checks out or runs code from the pull
-# request. It only reads the PR's diff as text through the GitHub API, and the
-# workflow itself always comes from the default branch, so a PR cannot change it.
+# Security: this runs on a schedule, not on pull_request_target, so a pull request
+# cannot start it. It always runs from the default branch and never checks out or
+# runs code from a pull request. It only reads the PR's diff as text through the API.
 #
-# Run it by hand for any open PR: Actions > VirusTotal > Run workflow, enter the PR number.
+# To check one PR right away: Actions > VirusTotal > Run workflow, enter the PR number.
 
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review]
-    paths: ['README.md', 'CONTRIBUTING.md']
+  schedule:
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       pr:
-        description: Pull request number to check
-        required: true
+        description: Pull request number to check now (leave empty to check all new or changed ones)
+        required: false
 
 permissions:
   contents: read
   pull-requests: write
 
 concurrency:
-  group: virustotal-${{ github.event.pull_request.number || inputs.pr }}
-  cancel-in-progress: true
+  group: virustotal
+  cancel-in-progress: false
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - name: Check added links on VirusTotal
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr }}
+          PR_NUMBER: ${{ inputs.pr }}
         with:
           script: |
+            const crypto = require('crypto');
             const key = process.env.VT_API_KEY;
             if (!key) { core.setFailed('VT_API_KEY secret is not set.'); return; }
-            const prNumber = Number(process.env.PR_NUMBER);
+            const only = (process.env.PR_NUMBER || '').trim();
+            if (only && !/^\d+$/.test(only)) { core.setFailed('The pull request number must be a number.'); return; }
             const { owner, repo } = context.repo;
 
-            // Collect URLs on added lines of README.md / CONTRIBUTING.md.
-            const files = await github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number: prNumber, per_page: 100 });
-            const urls = new Set();
-            for (const f of files) {
-              if (!['README.md', 'CONTRIBUTING.md'].includes(f.filename) || !f.patch) continue;
-              for (const line of f.patch.split('\n')) {
-                if (!line.startsWith('+') || line.startsWith('+++')) continue;
-                for (const m of line.matchAll(/https?:\/\/[^\s)>"'\]]+/g)) urls.add(m[0].replace(/[.,;:]+$/, ''));
-              }
-            }
-            if (urls.size === 0) { core.info('No added links to check.'); return; }
+            const MAX_REQUESTS = 100;  // per run; the free API allows 500 a day
+            const MAX_LINKS = 40;      // per pull request; the rest is left for a manual look
+            const MARKER = '<!-- virustotal-check';
+            const WATCHED = ['README.md', 'CONTRIBUTING.md'];
+
+            // Thrown to leave a pull request for the next run without commenting on it.
+            class TryLater extends Error {}
+            // Thrown to end the whole run: request limit reached.
+            class OutOfRequests extends Error {}
 
             // Free API tier: 4 requests per minute.
             const sleep = ms => new Promise(r => setTimeout(r, ms));
-            let last = 0;
+            let last = 0, used = 0;
             async function vt(path, opts = {}) {
+              if (used >= MAX_REQUESTS) throw new OutOfRequests(`${used} requests used in this run`);
               const wait = last + 16000 - Date.now();
               if (wait > 0) await sleep(wait);
-              last = Date.now();
-              return fetch(`https://www.virustotal.com/api/v3${path}`, { ...opts, headers: { 'x-apikey': key, ...(opts.headers || {}) } });
+              last = Date.now(); used++;
+              let r;
+              try {
+                r = await fetch(`https://www.virustotal.com/api/v3${path}`, { ...opts, headers: { 'x-apikey': key } });
+              } catch (e) { throw new TryLater(`VirusTotal could not be reached: ${e.message}`); }
+              if (r.status === 429) throw new OutOfRequests('VirusTotal request limit reached');
+              if (r.status === 401 || r.status === 403) throw new Error(`VirusTotal refused the API key (HTTP ${r.status})`);
+              if (r.status >= 500) throw new TryLater(`VirusTotal error: HTTP ${r.status}`);
+              return r;
             }
-            const urlId = u => Buffer.from(u).toString('base64url');
 
+            // Returns vendor counts, or null if VirusTotal does not accept the link.
             async function stats(u) {
-              const r = await vt(`/urls/${urlId(u)}`);
+              const r = await vt(`/urls/${Buffer.from(u).toString('base64url')}`);
               if (r.ok) {
                 const a = (await r.json()).data.attributes;
                 if (a.last_analysis_stats && a.last_analysis_date) return a.last_analysis_stats;
-              } else if (r.status !== 404) {
-                throw new Error(`lookup failed: HTTP ${r.status}`);
-              }
-              // No report yet: submit and poll.
+              } else if (r.status !== 404) return null;
+              // No report yet: submit it and wait for the result.
               const s = await vt('/urls', { method: 'POST', body: new URLSearchParams({ url: u }) });
-              if (!s.ok) throw new Error(`submit failed: HTTP ${s.status}`);
+              if (!s.ok) return null;
               const id = (await s.json()).data.id;
-              for (let i = 0; i < 12; i++) {
+              for (let i = 0; i < 8; i++) {
                 const p = await vt(`/analyses/${id}`);
-                if (!p.ok) throw new Error(`analysis failed: HTTP ${p.status}`);
+                if (!p.ok) break;
                 const a = (await p.json()).data.attributes;
                 if (a.status === 'completed') return a.stats;
               }
-              throw new Error('analysis did not finish in time');
+              throw new TryLater(`scan of ${u} is not finished yet`);
             }
 
-            const rows = [];
-            let bad = false, review = false;
-            for (const u of urls) {
-              let verdict, s = {};
-              try {
-                s = await stats(u);
-                if (s.malicious >= 2 || s.suspicious >= 3) { verdict = '❌ Malicious'; bad = true; }
+            // Only this workflow's own comment counts. Anyone can write the marker text in a comment.
+            async function ownComment(number) {
+              const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: number, per_page: 100 });
+              return comments.find(c => c.user?.login === 'github-actions[bot]' && c.body?.startsWith(MARKER));
+            }
+
+            async function check(pr) {
+              const number = pr.number, sha = pr.head.sha;
+              const tag = `${MARKER} sha=${sha} -->`;
+              const prev = await ownComment(number);
+              if (!only && prev?.body.startsWith(tag)) return null;
+
+              const files = await github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number: number, per_page: 100 });
+              const urls = new Set();
+              const notes = [];
+              for (const f of files) {
+                if (!WATCHED.includes(f.filename)) continue;
+                if (!f.patch) {
+                  if (f.additions > 0) notes.push(`The change to ${f.filename} is too large to read automatically. Check its links by hand.`);
+                  continue;
+                }
+                for (const line of f.patch.split('\n')) {
+                  if (!line.startsWith('+')) continue;
+                  for (const m of line.matchAll(/https?:\/\/[^\s<>()"'`|\]]+/gi)) urls.add(m[0].replace(/[.,;:]+$/, ''));
+                }
+              }
+              // Nothing to check. An older comment is still updated, so it never shows outdated results.
+              if (urls.size === 0 && notes.length === 0 && !prev) return null;
+              if (urls.size > MAX_LINKS) notes.push(`This pull request adds ${urls.size} links. Only the first ${MAX_LINKS} were checked.`);
+
+              const rows = [];
+              let bad = false, review = notes.length > 0;
+              for (const u of [...urls].slice(0, MAX_LINKS)) {
+                const s = await stats(u);
+                let verdict;
+                if (!s) { verdict = '⚠️ Not accepted by VirusTotal'; review = true; }
+                else if (s.malicious >= 2 || s.suspicious >= 3) { verdict = '❌ Malicious'; bad = true; }
                 else if (s.malicious >= 1 || s.suspicious >= 1) { verdict = '⚠️ Review'; review = true; }
                 else verdict = '✅ Clean';
-              } catch (e) {
-                verdict = `⚠️ Error: ${e.message}`; review = true;
+                core.info(`#${number} ${u}: ${verdict} ${JSON.stringify(s)}`);
+                const report = `https://www.virustotal.com/gui/url/${crypto.createHash('sha256').update(u).digest('hex')}`;
+                rows.push(`| ${u} | ${verdict} | ${s?.malicious ?? '-'} | ${s?.suspicious ?? '-'} | [report](${report}) |`);
               }
-              core.info(`${u}: ${verdict} ${JSON.stringify(s)}`);
-              const link = `https://www.virustotal.com/gui/url/${require('crypto').createHash('sha256').update(u).digest('hex')}`;
-              rows.push(`| ${u} | ${verdict} | ${s.malicious ?? '-'} | ${s.suspicious ?? '-'} | [report](${link}) |`);
+
+              // If the pull request changed while it was being checked, check the new version next time.
+              const now = (await github.rest.pulls.get({ owner, repo, pull_number: number })).data;
+              if (now.head.sha !== sha) throw new TryLater('the pull request changed during the check');
+
+              const summary = bad ? '❌ At least one link was flagged as malicious. Do not merge.'
+                : review ? '⚠️ Something here needs a manual look before merging.'
+                : rows.length ? '✅ All added links are clean on VirusTotal.'
+                : 'This pull request no longer adds any links.';
+              const body = [tag, '### VirusTotal check', '', summary, '',
+                ...notes.flatMap(n => [`⚠️ ${n}`, '']),
+                ...(rows.length ? ['| Link | Result | Malicious | Suspicious | Details |', '|---|---|---|---|---|', ...rows, ''] : []),
+                `_Checked version ${sha.slice(0, 7)}. Clean means no vendor flagged it, not that the tool is good. New domains are often unrated._`].join('\n');
+              if (prev) await github.rest.issues.updateComment({ owner, repo, comment_id: prev.id, body });
+              else await github.rest.issues.createComment({ owner, repo, issue_number: number, body });
+              return bad ? '❌ Malicious' : review ? '⚠️ Review' : '✅ Clean';
             }
 
-            const marker = '<!-- virustotal-check -->';
-            const summary = bad ? '❌ At least one link was flagged as malicious. Do not merge.'
-              : review ? '⚠️ At least one link needs a manual look before merging.'
-              : '✅ All added links are clean on VirusTotal.';
-            const body = [marker, '### VirusTotal check', '', summary, '',
-              '| Link | Result | Malicious | Suspicious | Details |', '|---|---|---|---|---|', ...rows, '',
-              '_Clean means no vendor flagged it, not that the tool is good. New domains are often unrated._'].join('\n');
+            // Newest first, so new submissions are not held up by older ones.
+            const prs = only
+              ? [(await github.rest.pulls.get({ owner, repo, pull_number: Number(only) })).data]
+              : await github.paginate(github.rest.pulls.list, { owner, repo, state: 'open', sort: 'created', direction: 'desc', per_page: 100 });
 
-            // Update one comment instead of adding a new one each run.
-            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: prNumber, per_page: 100 });
-            const prev = comments.find(c => c.body?.includes(marker));
-            if (prev) await github.rest.issues.updateComment({ owner, repo, comment_id: prev.id, body });
-            else await github.rest.issues.createComment({ owner, repo, issue_number: prNumber, body });
-            await core.summary.addRaw(body).write();
+            const done = [];
+            let stopped = '';
+            for (const pr of prs) {
+              try {
+                const result = await check(pr);
+                if (result) done.push([pr.number, result]);
+                else if (only) core.notice(`#${pr.number} adds no links to check.`);
+              } catch (e) {
+                if (e instanceof OutOfRequests) { stopped = e.message; break; }
+                if (!(e instanceof TryLater)) throw e;
+                core.warning(`#${pr.number} will be checked again later: ${e.message}`);
+                if (only) core.setFailed(e.message);
+              }
+            }
 
-            if (bad) core.setFailed('Malicious link found.');
-            else if (review) core.setFailed('A link needs manual review.');
+            if (stopped) {
+              const msg = `Stopped early: ${stopped}. The rest is left for the next run.`;
+              if (only) core.setFailed(msg); else core.notice(msg);
+            }
+            await core.summary.addRaw([`### VirusTotal: ${done.length} pull request(s) checked, ${used} requests used`, '',
+              ...(stopped ? [`Stopped early: ${stopped}. The rest is left for the next run.`, ''] : []),
+              ...(done.length ? ['| Pull request | Result |', '|---|---|', ...done.map(([n, r]) => `| #${n} | ${r} |`)] : [])].join('\n')).write();
+            if (only && done.some(([, r]) => r.startsWith('❌'))) core.setFailed('Malicious link found.');
