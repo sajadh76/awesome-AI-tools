@@ -135,6 +135,7 @@
 
 ## 💻 Programming
 - [Agent QA](https://github.com/vostride/agent-qa) - 🔓 Self-improving QA agent for natural-language web and mobile tests, with a CLI, dashboard, MCP server, persistent execution memory, and UI-change adaptation.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - 🔓 Self-hosted AI API gateway and token relay written in Go and React, with OpenAI- and Anthropic-compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [Codex](https://openai.com/codex/) - Build with agents. Codex accelerates real engineering work, from planning and building features to refactors, reviews, and releases.
 - [Cursor](https://www.cursor.com/) - Integrated advanced AI features directly into the coding environment.
 - [GitHub Copilot](https://github.com/features/copilot) - 🔓 The AI code editor for everyone.
