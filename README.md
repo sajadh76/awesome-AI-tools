@@ -183,6 +183,7 @@
 - [kdpbook.io](https://kdpbook.io) - AI book studio for Amazon KDP: describe a book in a chat and get the print PDF, full-wrap cover, Kindle eBook and listing, ready to upload.
 - [QuillBot](https://quillbot.com) - Write effortlessly and efficiently with QuillBot's suite of AI tools. Paraphrase, check grammar, analyze tone, improve fluency, and more.
 - [ResumeAI](https://withresumeai.com/) - Free ATS compatibility checker and AI resume builder.
+- [Sofia](https://www.sofia-post.com/en) - Writes social media captions from photos and adapts them for each network. A free plan is available.
 - [WarmQuant](https://warmquant.com/) - AI-assisted English drafting with selectable writing angles, author and reader personas, and editable saved drafts.
 - [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) - Generates customizable stories from genre, tone, characters, plot details, and length.
 - [Writesonic](https://writesonic.com) - AI tool for generating articles, blog posts, and more.
