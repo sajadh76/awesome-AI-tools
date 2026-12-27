@@ -38,6 +38,7 @@
 - [👥 Contributors](#-contributors)
 
 ## 🧠 Agentic AI
+- [Alook](https://alook.ai/) - Open-source (Apache-2.0) local-first multiplayer team chat where teammates and local AI coding agents (Claude Code, Codex, OpenCode, Cursor) collaborate in shared channels with zero seat fees.
 - [Aident Loadout](https://aident.ai) - Remote MCP server and CLI that gives AI agents 400+ Skills and reusable app connections through one account; free pay-as-you-go plan available.
 - [Alpha OSINT Prospector](https://github.com/johnisanerd/alphaosint-prospector) - 🔓 Claude Code plugin for B2B prospecting that finds companies hiring for the roles you sell into, scores them 0-100 and names decision-makers. Paid Apify usage.
 - [API.market MCP Gateway](https://api.market/api/mcp/gateway) - Hosted API discovery and execution for AI agents; account required, OAuth/API key, per-API pricing.
