@@ -53,6 +53,7 @@
 - [BlynkAI Tudo](https://blynkai.app/tudo/) - An AI task manager for iPhone that turns voice notes, screenshots, shared content, and complex goals into organized tasks and subtasks.
 - [BulkPublish](https://app.bulkpublish.com/docs) - AI-agent social media publishing platform for creating, adapting, batch scheduling, cross-channel publishing, and analytics through API and MCP access.
 - [LogNorm](https://lognorm.com) - SEO and GEO growth backlog worked by AI agents (Claude Code, Codex, Cursor) via MCP; fixes verified on the live site.
+- [Mary4Beauty](https://github.com/Mary4Beauty/mary4beauty-skills) - 🔓 Checks public salon pages for treatments, prices, first-visit details, and booking links in a web-capable coding assistant.
 - [N8N](https://n8n.io/) - Secure and AI-native workflow automation tool for technical people.
 - [NotFair](https://github.com/nowork-studio/NotFair) - 🔓 Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads, powered by the Google Ads, Meta Ads, Search Console, and GA4 MCPs.
 - [OpenClaw](https://openclaw.ai/) - Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app.
