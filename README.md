@@ -154,6 +154,7 @@
 - [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic research database.
 - [Unriddle](https://www.unriddle.ai/) - Quickly understand papers, books, and recorded audio, write and cite with AI, and keep everything organized.
 - [Zotero](https://www.zotero.org) - Free, easy-to-use tool for managing citations and references.
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element PDF/DOCX/XLSX claim charts across 6.2M US (1976+) and EP (Dec 1978+) patents, with a free no-key MCP server.
 
 ## 📡 Streaming Data Analysis
 - [cPB](https://github.com/rezapaki1376/cPB) - 🔓 A method designed to handle the complexities of streaming time series data and the unique challenges of that setting.
