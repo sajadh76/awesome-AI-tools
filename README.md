@@ -180,6 +180,7 @@
 - [Copy.ai](https://copy.ai) - Assists in writing marketing copy, social media posts, etc.
 - [ImagineYourBook](https://www.imagineyourbook.com/) - Plans and drafts full manuscripts chapter by chapter, with series story bibles and Word/EPUB/Markdown export.
 - [Jasper.ai](https://jasper.ai) - AI for content creation, especially useful for SEO-optimized writing.
+- [KDPanda](https://kdpanda.com) - Turns one idea into a finished book for Amazon KDP, such as a novel, a picture book or a coloring book, with print-ready pages and cover. Free plan available.
 - [kdpbook.io](https://kdpbook.io) - AI book studio for Amazon KDP: describe a book in a chat and get the print PDF, full-wrap cover, Kindle eBook and listing, ready to upload.
 - [QuillBot](https://quillbot.com) - Write effortlessly and efficiently with QuillBot's suite of AI tools. Paraphrase, check grammar, analyze tone, improve fluency, and more.
 - [ResumeAI](https://withresumeai.com/) - Free ATS compatibility checker and AI resume builder.
