@@ -61,6 +61,7 @@
 
 ## 💼 Career
 - [JobEmerge](https://www.jobemerge.work) - AI career copilot: job-fit test, 19-language resume translator, Markdown editor.
+- [OpeningsFirst](https://openingsfirst.com/ai) - Connects ChatGPT and Claude to openings read daily from company career pages, tailors your resume to a job and tracks applications. One free application, then paid membership; sign-in required.
 
 ## 🤖 ChatBot, Summarization, and Note-Taking
 - [DeepSeek](https://www.deepseek.com/) - Rivals leading systems like OpenAI's ChatGPT, achieving comparable performance with significantly lower costs and resource consumption.
