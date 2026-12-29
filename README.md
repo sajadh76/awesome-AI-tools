@@ -170,6 +170,7 @@
 - [shortshort](https://www.shortshort.io/) - Turns one long talk, podcast or webinar into vertical 9:16 shorts, with a speaker-tracking crop and word-level captions.
 - [ShortSmash](https://github.com/hydope/shortsmash) - 🔓 Generates vertical shorts from a single prompt: AI script, neural voiceover, verified stock footage, karaoke captions, and one-click publishing to social platforms.
 - [Wedding AI](https://weddingai.studio) - AI wedding invitation video maker that turns templates, names, and photos into an HD MP4.
+- [YWave Studio Kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit) - 🔓 Zero-dependency AI video and drama batch storyboard studio (including an offline-friendly GitHub Pages Seedance 2.6 cost calculator and budget planner), executable 11-tool MCP server, resumable batch CLI, and Agent Skill supporting Seedance 2.6, HappyWan, Kling 4.5, subtitle removal, 4K upscaling, and Seed Audio 1.5; MIT-licensed.
 
 ## 🎤 Voice Generation
 - [CharaVox](https://charavox.com) - AI voice generation platform with character voices, voice cloning, and studio-quality TTS in 6 languages (en/zh/ja/ko/es/pt). Powered by VoxCPM.
