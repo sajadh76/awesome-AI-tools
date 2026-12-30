@@ -98,6 +98,7 @@
 - [This Person Does Not Exist](https://thispersondoesnotexist.com/) - Generates ultra-realistic images of people who don’t exist.
 
 ## 🌄 Image Generation and Enhancement
+- [APEXER](https://apexerai.com/en) - E-commerce visual production and store operations workflow platform covering 17 product photo, virtual try-on, detail-page, and video workflows across 15 interface languages, plus 7 free zero-login client-side browser preflight utilities.
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one uploaded photo into practical guidance for color analysis, outfits, hairstyles, and glasses.
 - [ClearCrowds](https://www.clearcrowds.com) - AI photo cleanup editor for removing crowds, clutter, glasses glare, text, numbers, and unwanted objects from photos.
 - [EmptyRoom AI](https://emptyroomai.com) - Virtual staging that furnishes vacant real estate listing photos in any style.
