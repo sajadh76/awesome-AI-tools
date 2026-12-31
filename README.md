@@ -82,6 +82,7 @@
 - [ZAMA](https://www.zama.ai/) - Build confidential applications on any blockchain.
 
 ## 💰 Finance
+- [AI K-Stock Data](https://aikstockdata.com) - Free Korean stock data over a remote MCP server: KOSPI, KOSDAQ and KONEX T+1 closing prices, indices, DART filing receipt times and earnings, plus JSON/CSV files and an OpenAPI spec. No API key or account is needed; data may be used non-commercially with attribution.
 - [Chaingpt](https://www.chaingpt.org/) - Advanced AI model that assists individuals and businesses working on Blockchain and cryptocurrency projects.
 - [Equibles](https://equibles.com) - Adds US stock data to ChatGPT, Claude and other AI assistants over MCP, covering SEC filings, financial statements, earnings call transcripts, insider trades and 13F holdings with links to the source documents; free plan available.
 - [PB-TABL](https://github.com/rezapaki1376/PB-TABL) - 🔓 This repository contains code for predicting market direction using data from the limit order book.
