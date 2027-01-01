@@ -73,6 +73,7 @@
 - [ORANO](https://oranoai.com) - Turns saved Reels, TikToks, YouTube videos and articles into searchable summaries and step-by-step plans; free to download, optional Pro plan.
 - [Screenpipe](https://screenpipe.com) - Searches locally captured screen text and audio for meeting notes and work summaries.
 - [SummarizAI](https://summarizai.ink) - Chrome extension for on-page YouTube summary, chapters, chat, and Study flashcards (free plan for students).
+- [TingTing Notes](https://www.tingtingnotes.com/) - Summarizes lectures and meetings from recordings and links slide photos to the transcript for playback.
 - [TLDR This](https://tldrthis.com) - Simplifies and summarizes lengthy articles or papers.
 - [WSUP AI](https://wsupai.app/) - Free AI character chat in the browser — talk to AI characters with no sign up. SFW only.
 
